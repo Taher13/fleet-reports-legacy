@@ -1,0 +1,16 @@
+{
+  "repo_notes": [
+    {
+      "content": "Fictional demo service (synthetic data, WMI ZZZ VINs). fleet-reports-legacy is a single-file Flask app (app.py) producing fleet utilisation and charging summary reports from an in-memory SQLite database (reports/data.py) and serving nightly report logs from var/logs/<VIN>/. No owning team is known (owner: unknown in the control repo's fleet.yaml) and there are no automated tests, so changes need a human reviewer found through Product Security. Fleet inventory and the remediation process live in the Taher13/security-remediation control repo."
+    }
+  ],
+  "pages": [
+    {
+      "title": "What this service does and who calls it",
+      "purpose": "Explain each report and its query parameters, the CSV export, where data and logs live, the lack of an owner and of tests, and the likely callers (fleet operations analysts' spreadsheets and cron jobs), so a reviewer unfamiliar with the repo can judge a change.",
+      "page_notes": [
+        {"content": "Callers (fictional, unverified): fleet operations analysts pull CSV exports into spreadsheets; a nightly job reads the report logs."}
+      ]
+    }
+  ]
+}
